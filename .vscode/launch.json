@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "CineScope",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "toolArgs": [
+        "--dart-define=TMDB_API_KEY=f0a53f48b1ad5ff1ee44aa5fa14b9286"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "946487775903",
+    "project_id": "flutterfirebasetest-e98ff",
+    "storage_bucket": "flutterfirebasetest-e98ff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:946487775903:android:b1d6eae921702a5d80c8aa",
+        "android_client_info": {
+          "package_name": "com.example.aflamk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "946487775903-9n0pttk978r7sln51jg4jl4p1e129h1k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.aflamk",
+            "certificate_hash": "9d5f73c3ddb27bdadd0786be83b92b5bce6cdc8c"
+          }
+        },
+        {
+          "client_id": "946487775903-2edbtcmgg5je96a2hr5lv0mic1uit56o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPZ-weftROgDRFweqxeRBaqt7wNnqxDbM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "946487775903-2edbtcmgg5je96a2hr5lv0mic1uit56o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "946487775903-936647asum1rj7q8nom9bu38ddd4u2ju.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.aflamk"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:946487775903:android:bb66f5acb1d5556880c8aa",
+        "android_client_info": {
+          "package_name": "com.example.firebaselessons"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "946487775903-o1uk2kmdd89b0ia48igp267d9mhuk86h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.firebaselessons",
+            "certificate_hash": "9d5f73c3ddb27bdadd0786be83b92b5bce6cdc8c"
+          }
+        },
+        {
+          "client_id": "946487775903-2edbtcmgg5je96a2hr5lv0mic1uit56o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPZ-weftROgDRFweqxeRBaqt7wNnqxDbM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "946487775903-2edbtcmgg5je96a2hr5lv0mic1uit56o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "946487775903-936647asum1rj7q8nom9bu38ddd4u2ju.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.aflamk"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
