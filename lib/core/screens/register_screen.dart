@@ -208,15 +208,12 @@ class _RegisterScreenState extends State<RegisterScreen> {
       ),
     );
   }
-
   Future<void> _onCreateAccount() async {
     if (isLoading) return;
-
     final name = nameController.text.trim();
     final email = emailController.text.trim();
     final password = passwordController.text;
     final confirmPassword = confirmPasswordController.text;
-
     if (name.isEmpty) {
       CustomSnackBar.show(
         context,
@@ -234,9 +231,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
       );
       return;
     }
-
     final emailRegex = RegExp(r'^[\w.+-]+@[\w-]+\.[\w.-]+$');
-
     if (!emailRegex.hasMatch(email)) {
       CustomSnackBar.show(
         context,
@@ -254,7 +249,6 @@ class _RegisterScreenState extends State<RegisterScreen> {
       );
       return;
     }
-
     if (confirmPassword.isEmpty) {
       CustomSnackBar.show(
         context,
@@ -263,7 +257,6 @@ class _RegisterScreenState extends State<RegisterScreen> {
       );
       return;
     }
-
     if (password != confirmPassword) {
       CustomSnackBar.show(
         context,

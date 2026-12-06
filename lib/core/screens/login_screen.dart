@@ -1,3 +1,4 @@
+import 'package:aflamk/core/screens/forgetpassword.dart';
 import 'package:aflamk/core/screens/home_screen.dart';
 import 'package:aflamk/core/screens/register_screen.dart';
 import 'package:aflamk/core/services/githup_service.dart';
@@ -123,7 +124,9 @@ class _LoginScreenState extends State<LoginScreen> {
             children: [
               const AuthLabel('Password'),
               GestureDetector(
-                onTap: () {},
+                onTap: () {
+                  Navigator.of(context).push(MaterialPageRoute(builder: (context) => ForgotPasswordScreen()));
+                },
                 child: const Text(
                   'Forgot?',
                   style: TextStyle(
@@ -235,7 +238,6 @@ class _LoginScreenState extends State<LoginScreen> {
       ),
     );
   }
-
   Future<void> _login() async {
     if (isLoading) return;
     final email = emailController.text.trim();
@@ -311,24 +313,17 @@ class _LoginScreenState extends State<LoginScreen> {
       }
     }
   }
-
   Future<void> _onGoogleSignIn() async {
     if (isLoading) return;
-
     setState(() {
       isLoading = true;
     });
-
     try {
       await _showLoading('Connecting to Google...');
-
       final credential = await _googleAuthService.signInWithGoogle();
-
       if (!mounted) return;
-
       if (credential == null || credential.user == null) {
         _hideLoading();
-
         CustomSnackBar.show(
           context,
           message: 'Google Sign-In failed. Please try again.',
@@ -336,19 +331,14 @@ class _LoginScreenState extends State<LoginScreen> {
         );
         return;
       }
-
       _hideLoading();
-
       CustomSnackBar.show(
         context,
         message: 'Welcome! Google login successful.',
         type: SnackBarType.success,
       );
-
       await Future.delayed(const Duration(milliseconds: 500));
-
       if (!mounted) return;
-
       Navigator.pushAndRemoveUntil(
         context,
         MaterialPageRoute(builder: (context) => HomeScreen()),
@@ -356,9 +346,7 @@ class _LoginScreenState extends State<LoginScreen> {
       );
     } catch (e) {
       if (!mounted) return;
-
       _hideLoading();
-
       CustomSnackBar.show(
         context,
         message: 'Something went wrong. Please try again.',
@@ -366,7 +354,6 @@ class _LoginScreenState extends State<LoginScreen> {
       );
     } finally {
       _hideLoading();
-
       if (mounted) {
         setState(() {
           isLoading = false;
@@ -374,24 +361,17 @@ class _LoginScreenState extends State<LoginScreen> {
       }
     }
   }
-
   Future<void> _onGitHubSignIn() async {
     if (isLoading) return;
-
     setState(() {
       isLoading = true;
     });
-
     try {
       await _showLoading('Connecting to GitHub...');
-
       final credential = await _githubAuthService.signInWithGitHub();
-
       if (!mounted) return;
-
       if (credential.user == null) {
         _hideLoading();
-
         CustomSnackBar.show(
           context,
           message: 'GitHub Sign-In failed. Please try again.',
@@ -399,19 +379,14 @@ class _LoginScreenState extends State<LoginScreen> {
         );
         return;
       }
-
       _hideLoading();
-
       CustomSnackBar.show(
         context,
         message: 'Welcome! GitHub login successful.',
         type: SnackBarType.success,
       );
-
       await Future.delayed(const Duration(milliseconds: 500));
-
       if (!mounted) return;
-
       Navigator.pushAndRemoveUntil(
         context,
         MaterialPageRoute(builder: (context) => HomeScreen()),
@@ -419,7 +394,6 @@ class _LoginScreenState extends State<LoginScreen> {
       );
     } on FirebaseAuthException catch (e) {
       if (!mounted) return;
-
       _hideLoading();
       FirebaseAuthErrorHandler.handle(context, e);
     } catch (e) {
